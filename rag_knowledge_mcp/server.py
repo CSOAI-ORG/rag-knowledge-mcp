@@ -17,7 +17,7 @@ import hashlib
 from typing import Optional, List
 from mcp.server.fastmcp import FastMCP
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 from datetime import datetime, timezone
 from collections import defaultdict
